@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-06",
   "source": "KENCIS 자동차 배출가스·소음 인증 (data.go.kr 15000988)",
   "counts": {
    "models": 1151,
    "verified": 995,
    "curated": 156,
    "certifications": 5061,
-   "unmapped": 37,
+   "unmapped": 38,
    "ambiguous": 1,
    "excluded": 12
   }
@@ -52627,8 +52627,7 @@
     "DICE",
     "DICE PLUS",
     "DICE TRUCK",
-    "다이스",
-    "다이스 버스"
+    "다이스"
    ],
    "firstCertifiedAt": "2021-03-19",
    "lastCertifiedAt": "2026-11-24",
@@ -52783,15 +52782,6 @@
      "office": "(주)킴스트",
      "vehNm": "DICE",
      "vehType": "KSTD02",
-     "fuel": "전기(EV)",
-     "gubun": "domestic"
-    },
-    {
-     "no": "TMY-KI-21-41",
-     "date": "2026-11-04",
-     "office": "(주)킴스트",
-     "vehNm": "다이스 버스",
-     "vehType": "DB1",
      "fuel": "전기(EV)",
      "gubun": "domestic"
     },
