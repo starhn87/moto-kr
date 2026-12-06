@@ -8097,7 +8097,8 @@
    "다이스",
    "DICE",
    "DICE PLUS",
-   "DICE TRUCK"
+   "DICE TRUCK",
+   "!다이스 버스@DB1"
   ],
   "displacement": null,
   "category": "스쿠터",
