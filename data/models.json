@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-21",
   "source": "KENCIS 자동차 배출가스·소음 인증 (data.go.kr 15000988)",
   "counts": {
    "models": 1151,
    "verified": 995,
    "curated": 156,
-   "certifications": 5061,
-   "unmapped": 38,
+   "certifications": 5065,
+   "unmapped": 39,
    "ambiguous": 1,
    "excluded": 12
   }
@@ -17711,15 +17711,6 @@
      "date": "2026-05-26",
      "office": "대전기계공업(주)",
      "vehNm": "Z500",
-     "vehType": "ER500E",
-     "fuel": "휘발유(Gasoline)",
-     "gubun": "import"
-    },
-    {
-     "no": "SMY-DJ-1",
-     "date": "2026-05-26",
-     "office": "대전기계공업(주)",
-     "vehNm": "Z500",
      "vehType": "ER500F",
      "fuel": "휘발유(Gasoline)",
      "gubun": "import"
@@ -17744,6 +17735,15 @@
     },
     {
      "no": "SMC-DJ-1",
+     "date": "2026-08-11",
+     "office": "대전기계공업(주)",
+     "vehNm": "Z500",
+     "vehType": "ER500F",
+     "fuel": "휘발유(Gasoline)",
+     "gubun": "import"
+    },
+    {
+     "no": "SMY-DJ-1",
      "date": "2026-08-11",
      "office": "대전기계공업(주)",
      "vehNm": "Z500",
@@ -24050,7 +24050,7 @@
     "UHR125T"
    ],
    "firstCertifiedAt": "2021-12-29",
-   "lastCertifiedAt": "2026-10-07",
+   "lastCertifiedAt": "2026-12-08",
    "certifications": [
     {
      "no": "MMC-DL-5",
@@ -24154,6 +24154,24 @@
     {
      "no": "TMY-DL-14-03",
      "date": "2026-10-07",
+     "office": "디앤에이모터스(주)",
+     "vehNm": "UHR125T",
+     "vehType": "SAP",
+     "fuel": "휘발유(Gasoline)",
+     "gubun": "domestic"
+    },
+    {
+     "no": "TDL-GS-14-03",
+     "date": "2026-12-08",
+     "office": "디앤에이모터스(주)",
+     "vehNm": "UHR125T",
+     "vehType": "SAP",
+     "fuel": "휘발유(Gasoline)",
+     "gubun": "domestic"
+    },
+    {
+     "no": "TMY-DL-14-03",
+     "date": "2026-12-08",
      "office": "디앤에이모터스(주)",
      "vehNm": "UHR125T",
      "vehType": "SAP",
