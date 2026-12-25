@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-25",
   "source": "KENCIS 자동차 배출가스·소음 인증 (data.go.kr 15000988)",
   "counts": {
    "models": 1151,
    "verified": 995,
    "curated": 156,
    "certifications": 5065,
-   "unmapped": 39,
+   "unmapped": 38,
    "ambiguous": 1,
    "excluded": 12
   }
@@ -71218,10 +71218,11 @@
    "emissionStandard": "euro5",
    "status": "verified",
    "aliases": [
-    "CMX500A"
+    "CMX500A",
+    "CMX500A3"
    ],
    "firstCertifiedAt": "2019-12-19",
-   "lastCertifiedAt": "2024-11-27",
+   "lastCertifiedAt": "2026-12-17",
    "certifications": [
     {
      "no": "KMC-HK-3",
@@ -71310,6 +71311,24 @@
      "office": "혼다코리아(주)",
      "vehNm": "CMX500A",
      "vehType": "PC56",
+     "fuel": "휘발유(Gasoline)",
+     "gubun": "import"
+    },
+    {
+     "no": "TMC-HK-3",
+     "date": "2026-12-17",
+     "office": "혼다코리아(주)",
+     "vehNm": "CMX500A3",
+     "vehType": "PC77",
+     "fuel": "휘발유(Gasoline)",
+     "gubun": "import"
+    },
+    {
+     "no": "TMY-HK-3",
+     "date": "2026-12-17",
+     "office": "혼다코리아(주)",
+     "vehNm": "CMX500A3",
+     "vehType": "PC77",
      "fuel": "휘발유(Gasoline)",
      "gubun": "import"
     }

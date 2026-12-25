@@ -1,27 +1,18 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-25",
   "source": "KENCIS 자동차 배출가스·소음 인증 (data.go.kr 15000988)",
   "counts": {
    "models": 1151,
    "verified": 995,
    "curated": 156,
    "certifications": 5065,
-   "unmapped": 39,
+   "unmapped": 38,
    "ambiguous": 1,
    "excluded": 12
   }
  },
  "unmapped": [
-  {
-   "vehNm": "CMX500A3",
-   "office": "혼다코리아(주)",
-   "brandHint": [
-    "혼다"
-   ],
-   "count": 2,
-   "lastDate": "2026-12-17"
-  },
   {
    "vehNm": "ZT703-RR",
    "office": "모토스타코리아(주)",
