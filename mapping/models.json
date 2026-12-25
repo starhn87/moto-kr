@@ -198,6 +198,24 @@
   "power": null
  },
  {
+  "nameKo": "TGB 딜리버리125",
+  "brand": "TGB",
+  "model": "딜리버리125",
+  "aliases": [
+   "딜리버리125"
+  ],
+  "displacement": 125,
+  "category": "스쿠터",
+  "electric": false,
+  "fuelGrade": "regular",
+  "seatHeight": null,
+  "weight": null,
+  "cylinders": 1,
+  "cooling": "air",
+  "fuelCapacity": null,
+  "power": 9
+ },
+ {
   "nameKo": "SMC 돌핀110",
   "brand": "SMC",
   "model": "돌핀110",
@@ -2620,6 +2638,24 @@
   "cooling": "liquid",
   "fuelCapacity": 14,
   "power": 111
+ },
+ {
+  "nameKo": "맥모터스 몬스터S",
+  "brand": "맥모터스",
+  "model": "몬스터S",
+  "aliases": [
+   "몬스터S"
+  ],
+  "displacement": null,
+  "category": "스쿠터",
+  "electric": true,
+  "fuelGrade": null,
+  "seatHeight": null,
+  "weight": null,
+  "cylinders": null,
+  "cooling": null,
+  "fuelCapacity": null,
+  "power": null
  },
  {
   "nameKo": "두카티 몬스터1200",
@@ -5082,7 +5118,11 @@
   "cylinders": 4,
   "cooling": "liquid",
   "fuelCapacity": 12,
-  "power": 152
+  "power": 152,
+  "aliases": [
+   "GSX-S1000S",
+   "GSX-S1000SRQ"
+  ]
  },
  {
   "nameKo": "스즈키 하야부사",
@@ -5151,7 +5191,10 @@
   "cylinders": 1,
   "cooling": "liquid",
   "fuelCapacity": 8.7,
-  "power": 38
+  "power": 38,
+  "aliases": [
+   "DR-Z400S@ER"
+  ]
  },
  {
   "nameKo": "스즈키 DR-Z4SM",
@@ -5166,7 +5209,10 @@
   "cylinders": 1,
   "cooling": "liquid",
   "fuelCapacity": 8.7,
-  "power": 38
+  "power": 38,
+  "aliases": [
+   "DR-Z400SM@ER"
+  ]
  },
  {
   "nameKo": "스즈키 DR-Z70",
@@ -5365,7 +5411,10 @@
   "cylinders": 4,
   "cooling": "liquid",
   "fuelCapacity": 19,
-  "power": 152
+  "power": 152,
+  "aliases": [
+   "GSX-S1000TRQ"
+  ]
  },
  {
   "nameKo": "스즈키 GSX-S1000GX",
@@ -5380,7 +5429,10 @@
   "cylinders": 4,
   "cooling": "liquid",
   "fuelCapacity": 19,
-  "power": 152
+  "power": 152,
+  "aliases": [
+   "GSX-S1000X"
+  ]
  },
  {
   "nameKo": "스즈키 GSX-S125",
@@ -5862,7 +5914,10 @@
   "cylinders": 3,
   "cooling": "liquid",
   "fuelCapacity": 18,
-  "power": 115
+  "power": 115,
+  "aliases": [
+   "MT09TRA"
+  ]
  },
  {
   "nameKo": "야마하 트리시티125",
@@ -9693,8 +9748,7 @@
   "brand": "할리데이비슨",
   "model": "로우라이더ST",
   "aliases": [
-   "Harley-Davidson FXLRST",
-   "Harley-Davidson FXRST"
+   "Harley-Davidson FXLRST"
   ],
   "displacement": 1923,
   "category": "크루저",
@@ -9702,6 +9756,24 @@
   "fuelGrade": "premium",
   "seatHeight": 720,
   "weight": 327,
+  "cylinders": 2,
+  "cooling": "air",
+  "fuelCapacity": 18.9,
+  "power": 103
+ },
+ {
+  "nameKo": "할리데이비슨 로우라이더 엘 디아블로",
+  "brand": "할리데이비슨",
+  "model": "로우라이더 엘 디아블로",
+  "aliases": [
+   "Harley-Davidson FXRST"
+  ],
+  "displacement": 1923,
+  "category": "크루저",
+  "electric": false,
+  "fuelGrade": "premium",
+  "seatHeight": 720,
+  "weight": 330,
   "cylinders": 2,
   "cooling": "air",
   "fuelCapacity": 18.9,
@@ -11040,7 +11112,6 @@
   "fuelCapacity": 13.6,
   "power": 87,
   "aliases": [
-   "CMX1100D2",
    "CMX1100A",
    "CMX1100D3"
   ]
@@ -11058,7 +11129,10 @@
   "cylinders": 2,
   "cooling": "liquid",
   "fuelCapacity": 13.6,
-  "power": 87
+  "power": 87,
+  "aliases": [
+   "CMX1100D2"
+  ]
  },
  {
   "nameKo": "혼다 레블500",
@@ -11611,6 +11685,24 @@
   "power": 24
  },
  {
+  "nameKo": "혼다 CRF250L",
+  "brand": "혼다",
+  "model": "CRF250L",
+  "aliases": [
+   "CRF250L"
+  ],
+  "displacement": 249,
+  "category": "오프로드",
+  "electric": false,
+  "fuelGrade": "regular",
+  "seatHeight": 875,
+  "weight": 144,
+  "cylinders": 1,
+  "cooling": "liquid",
+  "fuelCapacity": 7.7,
+  "power": 23
+ },
+ {
   "nameKo": "혼다 CRF300L",
   "brand": "혼다",
   "model": "CRF300L",
@@ -11743,7 +11835,11 @@
   "cylinders": 2,
   "cooling": "liquid",
   "fuelCapacity": 17.5,
-  "power": 48
+  "power": 48,
+  "aliases": [
+   "CB500XA@PC72",
+   "CB500XAC@PC72"
+  ]
  },
  {
   "nameKo": "혼다 PCX125",
@@ -11850,7 +11946,12 @@
   "cylinders": 2,
   "cooling": "air",
   "fuelCapacity": 14,
-  "power": 25
+  "power": 25,
+  "aliases": [
+   "MIRAGE@GV250N",
+   "미라쥬@지브이250엔",
+   "미라주@GV250DR"
+  ]
  },
  {
   "nameKo": "효성 미라쥬650",
@@ -12296,7 +12397,10 @@
   "cylinders": 6,
   "cooling": "liquid",
   "fuelCapacity": 26.5,
-  "power": 160
+  "power": 160,
+  "aliases": [
+   "BMW K 1600 B Grand America"
+  ]
  },
  {
   "nameKo": "BMW K1600B",
@@ -12799,7 +12903,8 @@
   "brand": "BMW",
   "model": "R나인T",
   "aliases": [
-   "BMW R nineT"
+   "BMW R nineT",
+   "BMW R1200 RnineT"
   ],
   "displacement": 1170,
   "category": "클래식",
@@ -14796,7 +14901,8 @@
   "fuelCapacity": 13,
   "power": 27,
   "aliases": [
-   "JOYMAX Z PLUS300"
+   "JOYMAX Z PLUS300",
+   "JOYMAX Z@LW30W1"
   ]
  },
  {
