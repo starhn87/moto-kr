@@ -67137,21 +67137,6 @@
   "NOISE_CERTI_NO": null,
   "OFFICE_NM": "대전기계공업(주)",
   "VEH_NM": "Z500",
-  "VEH_TYPE": "ER500E"
- },
- {
-  "CARTYPE": "이륜",
-  "EMIS_CERTI_NO": "SMY-DJ-1",
-  "EMIS_CERTI_DATE": "2026/05/26",
-  "FUELTYPE": "휘발유(Gasoline)",
-  "GUBUN1": "배출",
-  "GUBUN2": "소음",
-  "MUSTARD": null,
-  "MUSTARD2": null,
-  "NOISE_CERTI_DATE": null,
-  "NOISE_CERTI_NO": null,
-  "OFFICE_NM": "대전기계공업(주)",
-  "VEH_NM": "Z500",
   "VEH_TYPE": "ER500F"
  },
  {
@@ -68080,6 +68065,21 @@
   "MUSTARD2": null,
   "NOISE_CERTI_DATE": "2026/08/11",
   "NOISE_CERTI_NO": "SMC-DJ-1",
+  "OFFICE_NM": "대전기계공업(주)",
+  "VEH_NM": "Z500",
+  "VEH_TYPE": "ER500F"
+ },
+ {
+  "CARTYPE": "이륜",
+  "EMIS_CERTI_NO": "SMY-DJ-1",
+  "EMIS_CERTI_DATE": "2026/08/11",
+  "FUELTYPE": "휘발유(Gasoline)",
+  "GUBUN1": "배출",
+  "GUBUN2": "소음",
+  "MUSTARD": null,
+  "MUSTARD2": null,
+  "NOISE_CERTI_DATE": null,
+  "NOISE_CERTI_NO": null,
   "OFFICE_NM": "대전기계공업(주)",
   "VEH_NM": "Z500",
   "VEH_TYPE": "ER500F"
@@ -69433,5 +69433,35 @@
   "OFFICE_NM": "모토스타코리아(주)",
   "VEH_NM": "ZT703-RR",
   "VEH_TYPE": "ZT700-II"
+ },
+ {
+  "CARTYPE": "이륜",
+  "EMIS_CERTI_NO": null,
+  "EMIS_CERTI_DATE": null,
+  "FUELTYPE": "휘발유(Gasoline)",
+  "GUBUN1": "배출",
+  "GUBUN2": "소음",
+  "MUSTARD": null,
+  "MUSTARD2": "2018년 기준",
+  "NOISE_CERTI_DATE": "2026/12/17",
+  "NOISE_CERTI_NO": "TMC-HK-3",
+  "OFFICE_NM": "혼다코리아(주)",
+  "VEH_NM": "CMX500A3",
+  "VEH_TYPE": "PC77"
+ },
+ {
+  "CARTYPE": "이륜",
+  "EMIS_CERTI_NO": "TMY-HK-3",
+  "EMIS_CERTI_DATE": "2026/12/17",
+  "FUELTYPE": "휘발유(Gasoline)",
+  "GUBUN1": "배출",
+  "GUBUN2": "소음",
+  "MUSTARD": "2020년 1월 기준",
+  "MUSTARD2": null,
+  "NOISE_CERTI_DATE": null,
+  "NOISE_CERTI_NO": null,
+  "OFFICE_NM": "혼다코리아(주)",
+  "VEH_NM": "CMX500A3",
+  "VEH_TYPE": "PC77"
  }
 ]
