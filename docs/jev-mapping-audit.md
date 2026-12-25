@@ -45,7 +45,7 @@ run ID·evidence 입력 해시를 남긴다. 키·조사 원문은 남기지 않
 
 2026-09-27부터 저장소 변수는 shadow로 설정했다. 신규/변경 후보가 있는 동기화 실행에서만 측정하며, 감사 artifact를 30일 보관한다. 공통 저장소의 주간 이슈가 관측 결과와 수집 공백을 추적한다.
 
-호출은 공식 `@typesafe-ai/sdk@0.6.0`의 `TypeSafeClient.systemOne()`으로 수행하고,
+호출은 공식 `@typesafe-ai/sdk@0.7.0`의 `TypeSafeClient.systemOne()`으로 수행하고,
 공통 `observe`에 SDK 실행 함수를 전달해 시간 측정·응답 검증·오류 분류를 처리한다.
 검증 실패는 관찰 artifact의 `result.error.issues`에 경로·코드로 남는다. 질문·예산·2초
 timeout·재시도 0·Shadow 기록은 이 저장소가 소유한다. 기존 매핑과 공개 API 동작은 유지한다.
