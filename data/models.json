@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-28",
   "source": "KENCIS 자동차 배출가스·소음 인증 (data.go.kr 15000988)",
   "counts": {
    "models": 1155,
    "verified": 1008,
    "curated": 147,
-   "certifications": 5065,
-   "unmapped": 38,
+   "certifications": 5067,
+   "unmapped": 39,
    "ambiguous": 1,
    "excluded": 12
   }
